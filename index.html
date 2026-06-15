@@ -3,76 +3,30 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>跳转页面</title>
-
-  <style>
-    body {
-      margin: 0;
-      padding: 0;
-      height: 100vh;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      background-color: #f5f5f5;
-      font-family: Arial, sans-serif;
-    }
-
-    .container {
-      width: 90%;
-      max-width: 360px;
-      text-align: center;
-    }
-
-    button {
-      width: 100%;
-      height: 48px;
-      margin-bottom: 16px;
-      border: none;
-      border-radius: 8px;
-      background-color: #1677ff;
-      color: #ffffff;
-      font-size: 16px;
-      cursor: pointer;
-    }
-
-    button:active {
-      opacity: 0.8;
-    }
-  </style>
+  <title></title>
 </head>
 
 <body>
-  <div class="container">
-    <button onclick="jumpTo('https://www.baidu.com/')">
-      点击跳转百度
-    </button>
+<script>
+  /**
+   * 跳转指定网站
+   */
+  function jumpTo(url) {
+    window.location.href = url;
+  }
 
-    <button onclick="jumpTo('https://github.com/')">
-      点击跳转 GitHub
-    </button>
+  /**
+   * 初始化方法
+   * 页面加载完成后执行
+   */
+  function init() {
+    setTimeout(function () {
+      jumpTo('https://y7slots.com/');
+    }, 1000);
+  }
 
-    <button onclick="jumpTo('https://y7slots.com/')">
-      点击跳转 y7slots
-    </button>
-  </div>
-
-  <script>
-    /**
-     * 初始化方法
-     */
-    function init() {
-      console.log("页面初始化完成");
-    }
-
-    /**
-     * 跳转指定网站
-     */
-    function jumpTo(url) {
-      window.location.href = url;
-    }
-
-    // 页面加载完成后执行初始化方法
-    window.onload = init;
-  </script>
+  // 页面加载完成后执行初始化
+  window.onload = init;
+</script>
 </body>
 </html>
